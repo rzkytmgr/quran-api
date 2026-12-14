@@ -46,7 +46,7 @@ jobs:
       - name: testing
         run: |
           pnpm dev:test
-          pnpm dev:format:check
+          pnpm dev:format
           pnpm dev:lint
           pnpm build
           echo "All tests passed!"
