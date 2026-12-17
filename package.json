@@ -47,7 +47,7 @@
   "packageManager": "pnpm@10.10.0",
   "pnpm": {
     "overrides": {
-      "vite": "7.3.7",
+      "vite": "7.3.8",
       "esbuild": "0.28.1"
     }
   },
@@ -79,7 +79,7 @@
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.72.1",
-    "vite": "7.3.7",
+    "vite": "7.3.8",
     "vitest": "^4.1.12"
   }
 }
