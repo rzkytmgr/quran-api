@@ -15,7 +15,7 @@ const cache = (req: Request, res: Response, next: NextFunction) => {
 
   const originalSend = res.send.bind(res);
   res.send = (body): Response => {
-    if (!(appConfig.notCachedPaths as readonly string[]).includes(req.path)) {
+    if (res.statusCode >= 200 && res.statusCode < 300 && !(appConfig.notCachedPaths as readonly string[]).includes(req.path)) {
       cachedResponses.set(url, {
         body: body as string,
         status: res.statusCode,
